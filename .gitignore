@@ -1,0 +1,25 @@
+# Generated databases
+*.sql
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sql-wal
+*.sql-shm
+*.sql-journal
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
